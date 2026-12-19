@@ -1,0 +1,30 @@
+{
+  "routes": {
+    "/v1/memecoin/wallet/AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv/pnl?mint=8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump": "wallet-pnl"
+  },
+  "args": {
+    "_": [
+      "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+      "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump"
+    ]
+  },
+  "fixtures": {
+    "wallet-pnl": {
+      "wallet": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+      "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+      "trades": 2,
+      "bought_sol": 0.6153,
+      "sold_sol": 1.3703,
+      "realized_pnl_sol": 0.755,
+      "realized_pnl_usd": 53.17,
+      "tokens_held_by_trades": 0,
+      "open_cost_sol": 0,
+      "open_value_sol": 0,
+      "unrealized_pnl_sol": 0,
+      "transactions_read": 2,
+      "fully_read": true,
+      "method": "Average cost: each sale is matched against the average price paid for the tokens held at that moment. Transfers in or out are not trades and are ignored.",
+      "source": "The wallet's own token account for this coin, read on chain; price from Jupiter."
+    }
+  }
+}
