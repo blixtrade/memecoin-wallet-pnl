@@ -1,3 +1,26 @@
+<p align="center">
+  <img src="assets/hero.png" alt="Memecoin Wallet PnL" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/solana.png" alt="solana" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/pumpfun.png" alt="pumpfun" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/discord.svg" alt="discord" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/blix.png" alt="blix" height="26">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/nodejs.svg" alt="nodejs" height="26">
+</p>
+
+<p align="center">
+  <a href="https://github.com/blixtrade/memecoin-wallet-pnl/stargazers"><img src="https://img.shields.io/github/stars/blixtrade/memecoin-wallet-pnl?style=for-the-badge&logo=github&color=8b5cf6&labelColor=0b101b" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/Dependencies-0-14f195?style=for-the-badge&labelColor=0b101b" alt="0 Dependencies">
+  <img src="https://img.shields.io/badge/Solana-On--Chain-14f195?style=for-the-badge&logo=solana&logoColor=white&labelColor=0b101b">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge&labelColor=0b101b" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <b><a href="https://blixtrade.github.io">🌐 Live Web Hub (45+ Tools)</a></b> ·
+  <b><a href="https://memecoinapi.com">🔌 Memecoin API</a></b> ·
+  <b><a href="https://github.com/blixtrade">🛠️ @blixtrade Org</a></b>
+</p>
+
+---
+
 # Memecoin Wallet PnL
 
 Profit and loss for any Solana wallet on any memecoin: SOL spent and got back, realized PnL, open position, from the wallet's own trades on chain.
