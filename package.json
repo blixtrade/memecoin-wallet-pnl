@@ -1,6 +1,6 @@
 {
   "name": "memecoin-wallet-pnl",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Profit and loss for any Solana wallet on any memecoin: SOL spent and got back, realized PnL, open position, from the wallet's own trades on chain. Powered by memecoinapi.com.",
   "type": "module",
   "main": "index.js",
