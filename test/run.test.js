@@ -63,3 +63,12 @@ test('a bad address fails before any request', async () => {
 
 
 test('view guards a missing trades count', () => { const out = view({ wallet: 'W', mint: 'M' }); assert.ok(out.includes('Trades:     -')); assert.ok(!out.includes('undefined')); });
+
+test('walletPnl validates mint before any request (#3)', async () => {
+  const { walletPnl } = await import('../index.js');
+  calls = [];
+  assert.throws(() => walletPnl('AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv', 'bad-mint'), (e) => e.code === 'bad_address');
+  assert.throws(() => walletPnl('AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv', ''), (e) => e.code === 'bad_address');
+  assert.throws(() => walletPnl('AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv'), (e) => e.code === 'bad_address');
+  assert.equal(calls.length, 0);
+});

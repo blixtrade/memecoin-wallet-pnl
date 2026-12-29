@@ -4,7 +4,7 @@ export { API, KEY_URL, MemecoinApiError };
 export const USAGE = 'Usage: memecoin-wallet-pnl <wallet> <mint> [--json]';
 
 /** What a wallet spent and got back on one coin. */
-export const walletPnl = (wallet, mint, o = {}) => call('/v1/memecoin/wallet/' + addr(wallet, 'wallet') + '/pnl', { ...o, query: { mint } });
+export const walletPnl = (wallet, mint, o = {}) => { addr(mint, 'mint'); return call('/v1/memecoin/wallet/' + addr(wallet, 'wallet') + '/pnl', { ...o, query: { mint } }); };
 
 const sign = (n, d = 4) => n == null ? '-' : (n > 0 ? '+' : '') + num(n, d);
 
