@@ -10,7 +10,7 @@ const sign = (n, d = 4) => n == null ? '-' : (n > 0 ? '+' : '') + num(n, d);
 
 export function view(d) {
   return [
-    'Wallet:     ' + d.wallet, 'Coin:       ' + d.mint, 'Trades:     ' + (d.trades == null ? '-' : d.trades),
+    'Wallet:     ' + (d.wallet ?? '-'), 'Coin:       ' + (d.mint ?? '-'), 'Trades:     ' + (d.trades == null ? '-' : d.trades),
     'Spent:      ' + num(d.bought_sol, 4) + ' SOL', 'Got back:   ' + num(d.sold_sol, 4) + ' SOL',
     'Realized:   ' + sign(d.realized_pnl_sol) + ' SOL (' + usd(d.realized_pnl_usd) + ')',
     'Open:       ' + num(d.tokens_held_by_trades, 0) + ' tokens, cost ' + num(d.open_cost_sol, 4) + ' SOL, worth ' + num(d.open_value_sol, 4) + ' SOL (' + sign(d.unrealized_pnl_sol) + ')',
